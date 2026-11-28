@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400">
+  <rect width="860" height="400" fill="#efe9dc"/>
+  <rect x="40" y="40" width="780" height="320" fill="none" stroke="#c9bfa8" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="430" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" fill="#5b6168">Team photo goes here</text>
+  <text x="430" y="230" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#8a7a5c">one group picture in the office</text>
+</svg>

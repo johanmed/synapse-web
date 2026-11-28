@@ -1,0 +1,65 @@
+/* Plain, solid styling. No frameworks. */
+:root {
+  --ink: #1f2328;
+  --muted: #5b6168;
+  --paper: #fbfaf7;
+  --band: #efe9dc;
+  --accent: #1f5f5b;
+  --rule: #ddd6c6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 Georgia, "Times New Roman", serif;
+}
+
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
+
+/* Header */
+header { background: #fff; border-bottom: 1px solid var(--rule); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding-top: .9rem; padding-bottom: .9rem; }
+.brand { display: flex; align-items: center; gap: .55rem; font: 700 1.15rem/1 system-ui, sans-serif; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 1.1rem; font: 500 .95rem system-ui, sans-serif; }
+nav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
+nav a:hover, nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* The repeating crow band */
+.crows {
+  height: 40px;
+  background: var(--band) url("crow.svg") repeat-x left bottom / 62px 40px;
+}
+
+/* Content */
+main { padding-top: 2rem; padding-bottom: 3rem; }
+h1, h2, h3 { font-family: system-ui, sans-serif; line-height: 1.25; }
+h1 { font-size: 2rem; margin: .5rem 0 1rem; }
+h2 { font-size: 1.3rem; margin-top: 2.2rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+h3 { font-size: 1.05rem; margin-bottom: .3rem; }
+a { color: var(--accent); }
+.lead { font-size: 1.2rem; color: var(--muted); }
+
+/* Cards for services / work / team */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+.card { background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: .4rem 1.1rem 1rem; }
+.card h3 { margin-top: .8rem; }
+.card p { margin: .3rem 0; }
+
+/* Team photo */
+figure { margin: 1.5rem 0; }
+figure img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--rule); }
+figcaption { color: var(--muted); font-size: .9rem; margin-top: .4rem; }
+
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: system-ui, sans-serif; font-size: .9rem; color: var(--muted); }
+
+/* Highlighted placeholders, so drafts are easy to spot. Remove when filled in. */
+.todo { background: #fff3b0; padding: 0 .25em; border-radius: 3px; }
+
+/* Footer */
+footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+footer p { margin: 1rem 0 1.5rem; }
