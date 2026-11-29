@@ -45,8 +45,6 @@ a { color: var(--accent); }
 /* Cards for services / work / team */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
 .card { background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: .4rem 1.1rem 1rem; }
-.card h3 { margin-top: .8rem; }
-.card p { margin: .3rem 0; }
 
 /* Team photo */
 figure { margin: 1.5rem 0; }
@@ -56,9 +54,48 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .4rem; }
 table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
 th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
 th { font-family: system-ui, sans-serif; font-size: .9rem; color: var(--muted); }
+/* key/value tables have empty markdown headers -- hide the row */
+thead:has(th:empty) { display: none; }
 
 /* Highlighted placeholders, so drafts are easy to spot. Remove when filled in. */
 .todo { background: #fff3b0; padding: 0 .25em; border-radius: 3px; }
+
+/* Team member cards */
+.card .role {
+  font: 600 .82rem system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--accent);
+  margin: .15rem 0 .7rem;
+}
+.card h3 { margin-top: .8rem; margin-bottom: .15rem; }
+.card p { margin: .3rem 0; }
+
+/* Callout: single emphasized statement */
+.callout {
+  border-left: 3px solid var(--accent);
+  background: #fff;
+  padding: .8rem 1.1rem;
+  margin: 1.25rem 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 1.05rem;
+}
+
+/* Call-to-action buttons */
+.cta { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0; }
+.btn {
+  display: inline-block;
+  padding: .55rem 1.2rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font: 600 .95rem system-ui, sans-serif;
+}
+.btn:hover { background: #164a47; border-color: #164a47; }
+.btn-outline { background: transparent; color: var(--accent); }
+.btn-outline:hover { background: var(--accent); color: #fff; }
 
 /* Footer */
 footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }

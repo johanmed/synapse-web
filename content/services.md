@@ -1,55 +1,40 @@
 title: Services
 nav: Services
 
-# Services
+# Making bioinformatics and AI analysis accessible to a wider audience
 
-We sell expert time, by the hour, by the project or as a monthly retainer. Every engagement starts with a short call to agree on the question, the data and what you will get at the end.
+We provide a wide range of bioinformatics analysis and leverage
+[AI](ai.html) to dissect biological problems.
 
-Our core work is genetic and pangenomic analysis, and we use AI throughout to speed it up — see [what we do with AI](ai.html).
+## Genetic analyses
 
-## Genotyping
+- GWAS and QTL mapping of target phenotypes (physical, expression,
+  methylation, metabolite traits, etc.) across model organisms
 
-- Quality control of genotype data: call rates, sample mix-ups, relatedness, sex checks
-- Imputation and harmonisation across genotyping platforms and study cohorts
-- Population structure and kinship analysis
+- Identification of causal genes and genomic hotspots of biological
+  processes
 
-## Phenotyping
+- PheWAS and mediation analyses of genomic signals in disease or
+  experimental conditions
 
-- Curation and standardisation of trait data, including covariates and batch effects
-- Combining phenotypes across experiments, sites and seasons
-- Clear documentation, so the data can be reused and cited
+- Biological network construction and mechanistic analyses
 
-## Genetic analysis
+## Pangenomic analyses
 
-- QTL and eQTL mapping in model organisms, crops and outbred populations
-- Genome-wide association studies (GWAS)
-- Identifying candidate genes and interpreting hotspots, with links to public databases
+- Construction and analysis of pangenome graphs
+- Optimization of genotype accuracy using pangenomes
+- Performance comparison of pangenomes and linear reference genomes on
+  population genetic analyses
 
-## Pangenomic analysis
+## Biological data engineering
 
-- Building and analysing pangenome graphs that capture variation a single reference genome misses
-- Placing genotype and expression data on the pangenome for mapping
-- Comparing pangenome-based results with mapping against a single reference
+- Data mining
+- Data curation
+- Data storage
+- Data licensing
 
-## Linked data and RDF
 
-- Turning study metadata and results into RDF, so they can be queried with SPARQL
-- Linking your datasets to public ontologies and resources
-- Making data FAIR (findable, accessible, interoperable, reusable)
-
-## AI-driven data analysis
-
-- AI-assisted exploration of large datasets, from first look to final figures
-- Literature and database synthesis to support interpretation of results
-- Reports and summaries written for scientists, managers or funders
-
-## How we work
-
-| | |
-|---|---|
-| **Regions** | Africa, Europe, United States |
-| **Engagement** | Hourly, fixed-scope project, or monthly retainer |
-| **Deliverables** | Analysed data, figures, written report, and a walk-through call |
-| **Data** | Handled confidentially; we can work within your institution's systems |
-
-[Contact us](contact.html) to discuss your project.
+We are actively expanding the services that we offer at the interface
+of biology and AI. If you have a research project or any specific
+bioinformatic needs, we would like to hear from you. Reach us through
+our [contact email](contact.html).

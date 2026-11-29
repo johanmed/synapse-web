@@ -1,16 +1,18 @@
 title: Contact
 nav: Contact
 
-# Contact
+# Getting in touch with us
 
-We would be glad to hear about your project. Send a short description of your data and your question, and we will reply within two working days.
+We are happy to support your research using our bioinformatics and AI
+infrastructure. Send us an email with a short description of your data
+and research question, and we will promptly get back to you!
+
+We work with research groups or companies based in the United States,
+Europe and Africa.
 
 | | |
 |---|---|
-| **E-mail** | <span class="todo">info@example.com</span> |
-| **Company** | <span class="todo">Registered LLC name</span> |
-| **Registration** | Limited Liability Company registered in the State of Delaware, USA |
-| **Delaware file number** | <span class="todo">0000000</span> |
-| **Registered agent address** | <span class="todo">address</span> |
-
-We work with clients in Africa, Europe and the United States.
+| **E-mail** | [johan@medagbe.com](mailto:johan@medagbe.com) |
+| **Company** | Synapse Data Analytics, LLC |
+| **Address** | 2810 North Church Street STE 91078 Wilmington, DE, 19802 US |
+| **Registration number** | 10840293 |

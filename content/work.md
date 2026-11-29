@@ -1,24 +1,21 @@
-title: Our work
-nav: Our work
+title: Products
+nav: Products
 
-# Our work
-
-Software we build and maintain, and publications from our team's research experience.
+# We are dedicated to producing high-quality research and software
 
 ## Software
 
-### GeneNetwork
+- [Pinpoint](https://github.com/johanmed/pinpoint): exploring the
+  biology of model organisms with language models
 
-Our team contributes to [GeneNetwork](https://genenetwork.org), a long-running open resource for systems genetics: genotype and phenotype data for many species, with genetic mapping (QTL, eQTL, GWAS) available through the web interface and an API. Our contribution covers data integration, mapping services and the linked-data (RDF) descriptions that make results searchable, reusable and connected to public resources.
+- [GNAIS](https://git.genenetwork.org/genenetwork_ai_search/about/?h=master):
+  creating a natural language interface for GeneNetwork
 
-### AI assistants over research data
-
-We build AI assistants that work directly on research data: exploring datasets, querying linked-data resources, and supporting the interpretation of results such as *trans*-eQTL hotspots. People check every step — see [what we do with AI](ai.html).
-
-<span class="todo">TODO (Team): list concrete tools, repositories or demos that can be made public.</span>
 
 ## Publications
 
-<span class="todo">TODO (Team): list publications with DOI links. Candidates from our team's experience: adipose and liver eQTL in heterogeneous stock rats, *trans*-eQTL hotspot analyses, pangenomics, killifish ageing traits, natural variation in *Arabidopsis*.</span>
-
-[Contact us](contact.html) if you want to know more about any of this work.
+Medagbe, J.F.P., Kilyungi, B.M., Isaac, A., Kabua, A., Lisso, F.,
+Wambua, S., Williams, R.W. and Prins, P., 2026. An Expert-Curated
+Benchmark for Frontier and Local LLMs Querying a Biomedical Knowledge
+Graph. bioRxiv, pp.2026-10. [Google
+Scholar](https://www.biorxiv.org/content/10.64898/2026.10.04.756532v1.full)

@@ -20,7 +20,7 @@ import markdown
 SITE_NAME = "Synapse Data Analytics, LLC"
 TAGLINE = "Accelerating biological discoveries with AI"
 NAV = [
-    ("Home", "index.html"),
+    ("Home", "home.html"),
     ("Services", "services.html"),
     ("Biology", "biology.html"),
     ("AI", "ai.html"),
@@ -44,7 +44,7 @@ TEMPLATE = """<!DOCTYPE html>
 <body>
 <header>
   <div class="wrap bar">
-    <a class="brand" href="index.html"><img src="crow.svg" alt="" width="40" height="40"> {site}</a>
+    <a class="brand" href="home.html"><img src="crow.svg" alt="" width="40" height="40"> {site}</a>
     <nav>{nav}</nav>
   </div>
   <div class="crows" aria-hidden="true"></div>
@@ -77,6 +77,8 @@ def main():
     shutil.copytree(STATIC, OUT)
 
     for src in sorted(CONTENT.glob("*.md")):
+        if src.name.startswith("."):  # emacs lock files, e.g. .#work.md
+            continue
         md = markdown.Markdown(extensions=["meta", "tables", "attr_list", "md_in_html"])
         body = md.convert(src.read_text(encoding="utf-8"))
         meta = {k: v[0] for k, v in md.Meta.items()}

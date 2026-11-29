@@ -1,23 +1,40 @@
-title: AI work
-nav: AI
+title: AI analysis nav: AI
 
-# What we do with AI
+# AI is not a buzzword at Synapse, we actively apply it in biology
 
-AI does not replace careful analysis, but it changes how fast good analysis can be done. We use it throughout our work, with an expert checking every result.
+## Why do we use AI?
 
-## How we use AI
+In the midst of the hype around AI, there is a fundamental truth about
+its potential for accelerating research and digesting biology
+complexity. This could take different ways. At **Synapse**, we
+leverage AI to empower complex bioinformatics analyses that require
+deep scrutiny, thinking and exploration.
 
-- **Exploration:** getting quickly from a raw dataset to the questions worth asking
-- **Connecting data:** linking results to public databases, ontologies and linked-data (RDF) resources
-- **Interpretation:** summarising what is known about candidate genes and pathways from the literature
-- **Communication:** drafting reports and summaries for different audiences
+## How do we use AI?
 
-<span class="todo">TODO (Team): describe the AI project(s): e.g. AI assistants over GeneNetwork data, AI-supported interpretation of eQTL hotspots, linked-data querying.</span>
+We are a team of experts in different fields at the confluence of
+bioinformatics. We do not rely on AI to write code or design analysis
+pipelines. We use **LLMs** and **Deep Learning models** to:
 
-## Our principles
+<div class="cards" markdown="1"> <div class="card" markdown="1">
+*Generate hypotheses to daunting research questions in biology* </div>
+<div class="card" markdown="1"> *Integrate datasets and accumulate
+biological evidence* </div> <div class="card" markdown="1"> *Scale
+bioinformatic analysis and connect biological findings* </div> <div
+class="card" markdown="1"> *Evaluate the implications of the research
+findings for populations of organisms* </div> </div>
 
-- People make the decisions; AI supports them
-- Results are reproducible and documented
-- Client data stays confidential and is not used to train third-party models
+## Our principles on the use of AI
 
-These principles apply to every [service](services.html) we deliver. For the tools and publications behind this work, see [Our work](work.html).
+AI automation does not replace careful analysis but it changes how
+fast inference can be made. We put an emphasis on:
+
+- making design and analysis decisions ourselves before AI integration
+- controlling the behavior of AI on our systems
+- building guardrails to prevent data leakage
+- reproducing manually AI results and testing them using statistical
+  methods
+
+These principles apply to all [services](services.html) we
+offer. Consult our latest [solutions](work.html) for biological data
+analyses.
