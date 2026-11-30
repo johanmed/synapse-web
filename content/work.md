@@ -1,9 +1,9 @@
 title: Products
 nav: Products
 
-# We are dedicated to producing high-quality research and software
+## Producing high-quality research and software
 
-## Software
+### Software
 
 - [Pinpoint](https://github.com/johanmed/pinpoint): exploring the
   biology of model organisms with language models
@@ -12,7 +12,7 @@ nav: Products
   creating a natural language interface for GeneNetwork
 
 
-## Publications
+### Publications
 
 Medagbe, J.F.P., Kilyungi, B.M., Isaac, A., Kabua, A., Lisso, F.,
 Wambua, S., Williams, R.W. and Prins, P., 2026. An Expert-Curated

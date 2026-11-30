@@ -1,7 +1,7 @@
 title: Contact
 nav: Contact
 
-# Getting in touch with us
+## Getting in touch with us
 
 We are happy to support your research using our bioinformatics and AI
 infrastructure. Send us an email with a short description of your data

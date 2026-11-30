@@ -1,12 +1,12 @@
 title: Services
 nav: Services
 
-# Making bioinformatics and AI analysis accessible to a wider audience
+## Making bioinformatics and AI analysis accessible to a wider audience
 
 We provide a wide range of bioinformatics analysis and leverage
 [AI](ai.html) to dissect biological problems.
 
-## Genetic analyses
+### Genetic analyses
 
 - GWAS and QTL mapping of target phenotypes (physical, expression,
   methylation, metabolite traits, etc.) across model organisms
@@ -19,14 +19,14 @@ We provide a wide range of bioinformatics analysis and leverage
 
 - Biological network construction and mechanistic analyses
 
-## Pangenomic analyses
+### Pangenomic analyses
 
 - Construction and analysis of pangenome graphs
 - Optimization of genotype accuracy using pangenomes
 - Performance comparison of pangenomes and linear reference genomes on
   population genetic analyses
 
-## Biological data engineering
+### Biological data engineering
 
 - Data mining
 - Data curation

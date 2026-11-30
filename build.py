@@ -17,14 +17,14 @@ from pathlib import Path
 
 import markdown
 
-SITE_NAME = "Synapse Data Analytics, LLC"
+SITE_NAME = "Synapse Data Analytics"
 TAGLINE = "Accelerating biological discoveries with AI"
 NAV = [
     ("Home", "home.html"),
-    ("Services", "services.html"),
     ("Biology", "biology.html"),
     ("AI", "ai.html"),
-    ("Our work", "work.html"),
+    ("Services", "services.html"),
+    ("Products", "work.html"),
     ("Team", "team.html"),
     ("Contact", "contact.html"),
 ]
@@ -38,22 +38,21 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | {site}</title>
-<link rel="icon" href="crow.svg">
+<link rel="icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-{stem}">
 <header>
   <div class="wrap bar">
-    <a class="brand" href="home.html"><img src="crow.svg" alt="" width="40" height="40"> {site}</a>
+    <a class="brand" href="home.html"><img src="logo.png" alt="" width="40" height="40"> {site}</a>
     <nav>{nav}</nav>
   </div>
-  <div class="crows" aria-hidden="true"></div>
+  <div class="flock" aria-hidden="true"></div>
 </header>
 <main class="wrap">
 {body}
 </main>
 <footer>
-  <div class="crows" aria-hidden="true"></div>
   <div class="wrap">
     <p>{site} &middot; {tagline} &middot; <a href="contact.html">Contact</a></p>
   </div>
@@ -87,6 +86,7 @@ def main():
             site=SITE_NAME,
             tagline=TAGLINE,
             nav=render_nav(meta.get("nav", "")),
+            stem=src.stem,
             body=body,
         )
         (OUT / f"{src.stem}.html").write_text(page, encoding="utf-8")

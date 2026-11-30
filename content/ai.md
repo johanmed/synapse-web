@@ -1,30 +1,43 @@
-title: AI analysis nav: AI
+title: AI analysis
+nav: AI
 
-# AI is not a buzzword at Synapse, we actively apply it in biology
+## Actively applying AI in biological research
 
-## Why do we use AI?
+### Why do we use AI?
 
 In the midst of the hype around AI, there is a fundamental truth about
 its potential for accelerating research and digesting biology
-complexity. This could take different ways. At **Synapse**, we
-leverage AI to empower complex bioinformatics analyses that require
-deep scrutiny, thinking and exploration.
+complexity. This could take different ways. Synapse leverages AI to
+empower complex bioinformatics analyses that require deep scrutiny,
+thinking and exploration.
 
-## How do we use AI?
+<figure>
+<img src="ai.png" alt="A DNA double helix dissolving into a luminous neural network">
+<figcaption>Where AI meets biology: learning the code of life.</figcaption>
+</figure>
+
+### How do we use AI?
 
 We are a team of experts in different fields at the confluence of
 bioinformatics. We do not rely on AI to write code or design analysis
 pipelines. We use **LLMs** and **Deep Learning models** to:
 
-<div class="cards" markdown="1"> <div class="card" markdown="1">
-*Generate hypotheses to daunting research questions in biology* </div>
-<div class="card" markdown="1"> *Integrate datasets and accumulate
-biological evidence* </div> <div class="card" markdown="1"> *Scale
-bioinformatic analysis and connect biological findings* </div> <div
-class="card" markdown="1"> *Evaluate the implications of the research
-findings for populations of organisms* </div> </div>
+<div class="cards two" markdown="1">
+<div class="card" markdown="1">
+*Generate hypotheses to daunting research questions in biology*
+</div>
+<div class="card" markdown="1">
+*Integrate datasets and accumulate biological evidence*
+</div>
+<div class="card" markdown="1">
+*Scale bioinformatic analysis and connect biological findings*
+</div>
+<div class="card" markdown="1">
+*Evaluate the implications of the research findings for populations of organisms*
+</div>
+</div>
 
-## Our principles on the use of AI
+### Our principles on the use of AI
 
 AI automation does not replace careful analysis but it changes how
 fast inference can be made. We put an emphasis on:

@@ -1,12 +1,17 @@
 title: Home
 nav: Home
 
-# Generating biological insights, one synapse at a time
+## Generating biological insights, one synapse at a time
 
 <p class="lead">We leverage AI to scale the analysis of biological
-datasets and answer complex questions in biology</p>
+datasets and answer complex questions in biology.</p>
 
-## Pushing the frontiers of biological research
+<figure>
+<img src="home.png" alt="Two neurons reaching toward each other, the synapse between them sparking a DNA double helix">
+<figcaption>Connecting dots in biology through deep thinking.</figcaption>
+</figure>
+
+### Pushing the frontiers of biological research
 
 The complexity of biology calls for sophisticated methods for data
 analysis:
@@ -28,14 +33,14 @@ the physical properties of an organism. **How does this take place?**
 </div>
 </div>
 
-<p class="callout">We investigate those questions by teaching models
+<p class="callout">We investigate these questions by teaching models
 how to reason with biological data and connect findings at a deeper
 scale.</p>
 
-## Experience
+### Speaking both biology and computation
 
 Our team has been contributing to
-[GeneNetwork](https://www.genenetwork.org), a long-running open
+[GeneNetwork](https://genenetwork.org), a long-running open
 resource for systems genetics. We are experts in different fields at
 the confluence of bioinformatics: biology, data science, software
 engineering, and MLOps. We have worked on a number of projects at the

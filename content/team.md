@@ -1,10 +1,10 @@
 title: Team
 nav: Team
 
-# Creative minds solving hardest questions in biology
+## Creative minds solving hard questions in biology
 
 <figure>
-<img src="team-photo.svg" alt="The team together in the office">
+<img src="team.png" alt="The team together in the office">
 <figcaption>Synapse's team</figcaption>
 </figure>
 
@@ -12,12 +12,12 @@ We are a team of scientists with backgrounds in biology, genetics, data
 science, software engineering and MLOps. We combine our skills to
 design innovative solutions for biological research.
 
-## Team members
+### Team members
 
-<div class="cards" markdown="1">
+<div class="cards two" markdown="1">
 <div class="card" markdown="1">
 
-### Johannes Medagbe
+#### Johannes Medagbe
 <p class="role" markdown="1">**Team Lead** · AI and Data Science expert</p>
 
 [Johannes](https://www.linkedin.com/in/johannes-medagbe-73b246194)
@@ -29,7 +29,7 @@ Learning at the University of KwaZulu-Natal.
 </div>
 <div class="card" markdown="1">
 
-### Bonface Munyoki
+#### Bonface Munyoki
 <p class="role" markdown="1">**Compute Lead** · Software and MLOps expert</p>
 
 [Bonface](https://www.linkedin.com/in/munyoki-kilyungi) is our most
@@ -40,7 +40,7 @@ currently undertaking a PhD in Bioinformatics at Pwani University.
 </div>
 <div class="card" markdown="1">
 
-### Felix Lisso
+#### Felix Lisso
 <p class="role" markdown="1">**Bioinformatician** · Biology expert</p>
 
 [Felix](https://www.linkedin.com/in/lisso-felix-m-b8890b178) is a
@@ -51,7 +51,7 @@ Bioinformatics at Pwani University.
 </div>
 <div class="card" markdown="1">
 
-### Alexander Kabua
+#### Alexander Kabua
 <p class="role" markdown="1">**Software Engineer** · Bioinformatics expert</p>
 
 [Alex](https://www.linkedin.com/in/alexander-kabui-60718a18b) is our
@@ -62,9 +62,9 @@ Pwani University.
 </div>
 </div>
 
-## Collaborations
+### Collaborations
 
-- [GeneNetwork](https://www.genenetwork.org)
+- [GeneNetwork](https://genenetwork.org)
 - Pwani University Biosciences Research Center (PUBReC)
 - The University of Tennessee Health Science Center (UTHSC)
 

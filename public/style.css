@@ -1,11 +1,11 @@
 /* Plain, solid styling. No frameworks. */
 :root {
-  --ink: #1f2328;
-  --muted: #5b6168;
-  --paper: #fbfaf7;
-  --band: #efe9dc;
-  --accent: #1f5f5b;
-  --rule: #ddd6c6;
+  --ink: #16181a;
+  --muted: #6a6f75;
+  --paper: #fcfcfc;
+  --accent: #1a5f5a;
+  --rule: #e6e6e4;
+  --surface: #ffffff;
 }
 
 * { box-sizing: border-box; }
@@ -20,18 +20,60 @@ body {
 .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
 
 /* Header */
-header { background: #fff; border-bottom: 1px solid var(--rule); }
+header { background: var(--surface); border-bottom: 1px solid var(--rule); }
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding-top: .9rem; padding-bottom: .9rem; }
 .brand { display: flex; align-items: center; gap: .55rem; font: 700 1.15rem/1 system-ui, sans-serif; color: var(--ink); text-decoration: none; }
 nav { display: flex; flex-wrap: wrap; gap: 1.1rem; font: 500 .95rem system-ui, sans-serif; }
 nav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
 nav a:hover, nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
 
-/* The repeating crow band */
-.crows {
-  height: 40px;
-  background: var(--band) url("crow.svg") repeat-x left bottom / 62px 40px;
+/* Flock of crows: one composition per page. The flock migrates left to
+   right across the header following the menu order (home 8% -> contact 92%),
+   while each page gets a different internal flight pattern so it never
+   reads as a monotone slide. */
+.flock { height: 76px; position: relative; }
+.flock, .flock::before, .flock::after {
+  background-image: url("crow.svg");
+  background-repeat: no-repeat;
+  opacity: .8;
 }
+/* each pseudo-element is one extra crow; positions set per page below */
+.flock::before, .flock::after { content: ""; position: absolute; width: 34px; height: 30px; }
+
+/* home: taking off, ascending to the right */
+.page-home .flock { background-position: 8% 70%; background-size: 44px; }
+.page-home .flock::before { left: 15%; top: 6px; background-size: 34px; }
+.page-home .flock::after { left: 20%; top: 38px; background-size: 28px; }
+
+/* biology: gliding down, trailing behind */
+.page-biology .flock { background-position: 22% 40%; background-size: 38px; }
+.page-biology .flock::before { left: 30%; top: 44px; background-size: 26px; }
+.page-biology .flock::after { left: 15%; top: 10px; background-size: 22px; }
+
+/* ai: tight V-formation */
+.page-ai .flock { background-position: 36% 55%; background-size: 40px; }
+.page-ai .flock::before { left: 42%; top: 22px; background-size: 30px; }
+.page-ai .flock::after { left: 30%; top: 22px; background-size: 30px; }
+
+/* services: wide spread, level flight */
+.page-services .flock { background-position: 50% 60%; background-size: 34px; }
+.page-services .flock::before { left: 60%; top: 30px; background-size: 24px; }
+.page-services .flock::after { left: 41%; top: 20px; background-size: 30px; }
+
+/* products: vertical stack, hovering */
+.page-work .flock { background-position: 64% 50%; background-size: 40px; }
+.page-work .flock::before { left: 65%; top: 2px; background-size: 26px; }
+.page-work .flock::after { left: 65%; top: 48px; background-size: 26px; }
+
+/* team: close pair just ahead of the leader */
+.page-team .flock { background-position: 78% 58%; background-size: 38px; }
+.page-team .flock::before { left: 84%; top: 34px; background-size: 28px; }
+.page-team .flock::after { left: 74%; top: 14px; background-size: 24px; }
+
+/* contact: leaving the page, others receding left and shrinking */
+.page-contact .flock { background-position: 92% 35%; background-size: 44px; }
+.page-contact .flock::before { left: 84%; top: 26px; background-size: 28px; }
+.page-contact .flock::after { left: 77%; top: 48px; background-size: 20px; }
 
 /* Content */
 main { padding-top: 2rem; padding-bottom: 3rem; }
@@ -44,7 +86,10 @@ a { color: var(--accent); }
 
 /* Cards for services / work / team */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1.25rem 0; }
-.card { background: #fff; border: 1px solid var(--rule); border-radius: 6px; padding: .4rem 1.1rem 1rem; }
+/* force a 2x2 layout when 4 cards would otherwise flow 3+1 */
+.cards.two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 560px) { .cards.two { grid-template-columns: 1fr; } }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: .4rem 1.1rem 1rem; }
 
 /* Team photo */
 figure { margin: 1.5rem 0; }
@@ -71,10 +116,51 @@ thead:has(th:empty) { display: none; }
 .card h3 { margin-top: .8rem; margin-bottom: .15rem; }
 .card p { margin: .3rem 0; }
 
+/* Collapsible tree (model organisms, etc.) */
+.tree details {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  margin: .5rem 0;
+}
+.tree summary {
+  cursor: pointer;
+  padding: .55rem 1rem;
+  font: 600 1rem system-ui, sans-serif;
+  color: var(--ink);
+  list-style: none;
+  position: relative;
+}
+/* custom marker, so the arrow is styled */
+.tree summary::after {
+  content: "+";
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-weight: 700;
+}
+.tree details[open] summary::after { content: "\2212"; }  /* minus sign */
+.tree summary::-webkit-details-marker { display: none; }
+.tree summary:hover { color: var(--accent); }
+.tree details > ul { margin: 0; padding: .1rem 1rem .7rem 2rem; }
+.tree details > ul li { margin: .2rem 0; }
+
+/* Small home-page logo, floated left of the lead text */
+.home-logo {
+  float: left;
+  width: 64px;
+  height: 64px;
+  margin: 0 1rem .25rem 0;
+  border-radius: 10px;
+}
+.home-logo + .lead { overflow: hidden; }  /* keep the paragraph from wrapping under the float */
+
 /* Callout: single emphasized statement */
 .callout {
   border-left: 3px solid var(--accent);
-  background: #fff;
+  background: var(--surface);
   padding: .8rem 1.1rem;
   margin: 1.25rem 0;
   border-radius: 0 6px 6px 0;
@@ -93,7 +179,7 @@ thead:has(th:empty) { display: none; }
   text-decoration: none;
   font: 600 .95rem system-ui, sans-serif;
 }
-.btn:hover { background: #164a47; border-color: #164a47; }
+.btn:hover { background: #144d49; border-color: #144d49; }
 .btn-outline { background: transparent; color: var(--accent); }
 .btn-outline:hover { background: var(--accent); color: #fff; }
 
