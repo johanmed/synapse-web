@@ -20,7 +20,7 @@ import markdown
 SITE_NAME = "Synapse Data Analytics"
 TAGLINE = "Accelerating biological discoveries with AI"
 NAV = [
-    ("Home", "home.html"),
+    ("Home", "index.html"),
     ("Biology", "biology.html"),
     ("AI", "ai.html"),
     ("Services", "services.html"),
@@ -44,7 +44,7 @@ TEMPLATE = """<!DOCTYPE html>
 <body class="page-{stem}">
 <header>
   <div class="wrap bar">
-    <a class="brand" href="home.html"><img src="logo.png" alt="" width="40" height="40"> {site}</a>
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="40" height="40"> {site}</a>
     <nav>{nav}</nav>
   </div>
   <div class="flock" aria-hidden="true"></div>
