@@ -42,12 +42,12 @@ TEMPLATE = """<!DOCTYPE html>
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="page-{stem}">
+<div class="flock" aria-hidden="true"></div>
 <header>
   <div class="wrap bar">
     <a class="brand" href="index.html"><img src="logo.png" alt="" width="40" height="40"> {site}</a>
     <nav>{nav}</nav>
   </div>
-  <div class="flock" aria-hidden="true"></div>
 </header>
 <main class="wrap">
 {body}

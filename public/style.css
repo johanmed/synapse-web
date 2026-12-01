@@ -10,8 +10,12 @@
 
 * { box-sizing: border-box; }
 
+html { height: 100%; }
+
 body {
   margin: 0;
+  position: relative;  /* anchor for the .flock layer, which spans the document */
+  min-height: 100%;    /* so short pages still spread the flock down the screen */
   background: var(--paper);
   color: var(--ink);
   font: 17px/1.6 Georgia, "Times New Roman", serif;
@@ -27,53 +31,61 @@ nav { display: flex; flex-wrap: wrap; gap: 1.1rem; font: 500 .95rem system-ui, s
 nav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; }
 nav a:hover, nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
 
-/* Flock of crows: one composition per page. The flock migrates left to
-   right across the header following the menu order (home 8% -> contact 92%),
-   while each page gets a different internal flight pattern so it never
-   reads as a monotone slide. */
-.flock { height: 76px; position: relative; }
-.flock, .flock::before, .flock::after {
-  background-image: url("crow.svg");
+/* Flock of crows, spread down the page as a faint silk-screen. The layer spans
+   the whole document body and scrolls with it, so the birds belong to the page
+   rather than hovering in the viewport. One element plus its two pseudo-
+   elements, each carrying several background layers, gives ten birds in plain
+   CSS: no markup of its own and no script. Decorative only (aria-hidden). */
+.flock {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .1;
+  background-image: url("crow.svg"), url("crow.svg"), url("crow.svg"), url("crow.svg");
+  background-position: 5% 10%, 91% 38%, 12% 62%, 85% 88%;
+  background-size: 136px auto, 112px auto, 92px auto, 128px auto;
   background-repeat: no-repeat;
-  opacity: .8;
 }
-/* each pseudo-element is one extra crow; positions set per page below */
-.flock::before, .flock::after { content: ""; position: absolute; width: 34px; height: 30px; }
+/* two more layers of three birds each, smaller and lighter: the birds far back
+   in the flock. The last layer is flipped, so a few of them fly the other way. */
+.flock::before, .flock::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+}
+.flock::before {
+  opacity: .78;
+  background-image: url("crow.svg"), url("crow.svg"), url("crow.svg");
+  background-position: 30% 22%, 66% 55%, 88% 72%;
+  background-size: 64px auto, 72px auto, 84px auto;
+}
+.flock::after {
+  opacity: .55;
+  transform: scaleX(-1);
+  background-image: url("crow.svg"), url("crow.svg"), url("crow.svg");
+  background-position: 78% 14%, 22% 45%, 55% 80%;
+  background-size: 56px auto, 60px auto, 50px auto;
+}
 
-/* home: taking off, ascending to the right */
-.page-home .flock { background-position: 8% 70%; background-size: 44px; }
-.page-home .flock::before { left: 15%; top: 6px; background-size: 34px; }
-.page-home .flock::after { left: 20%; top: 38px; background-size: 28px; }
+@media (max-width: 640px) {
+  .flock {
+    background-position: 2% 8%, 94% 38%, 3% 62%, 90% 88%;
+    background-size: 84px auto, 70px auto, 58px auto, 80px auto;
+  }
+  .flock::before {
+    background-position: 26% 20%, 64% 52%, 92% 70%;
+    background-size: 40px auto, 44px auto, 52px auto;
+  }
+  .flock::after {
+    background-position: 76% 14%, 18% 44%, 52% 78%;
+    background-size: 34px auto, 38px auto, 32px auto;
+  }
+}
 
-/* biology: gliding down, trailing behind */
-.page-biology .flock { background-position: 22% 40%; background-size: 38px; }
-.page-biology .flock::before { left: 30%; top: 44px; background-size: 26px; }
-.page-biology .flock::after { left: 15%; top: 10px; background-size: 22px; }
-
-/* ai: tight V-formation */
-.page-ai .flock { background-position: 36% 55%; background-size: 40px; }
-.page-ai .flock::before { left: 42%; top: 22px; background-size: 30px; }
-.page-ai .flock::after { left: 30%; top: 22px; background-size: 30px; }
-
-/* services: wide spread, level flight */
-.page-services .flock { background-position: 50% 60%; background-size: 34px; }
-.page-services .flock::before { left: 60%; top: 30px; background-size: 24px; }
-.page-services .flock::after { left: 41%; top: 20px; background-size: 30px; }
-
-/* products: vertical stack, hovering */
-.page-work .flock { background-position: 64% 50%; background-size: 40px; }
-.page-work .flock::before { left: 65%; top: 2px; background-size: 26px; }
-.page-work .flock::after { left: 65%; top: 48px; background-size: 26px; }
-
-/* team: close pair just ahead of the leader */
-.page-team .flock { background-position: 78% 58%; background-size: 38px; }
-.page-team .flock::before { left: 84%; top: 34px; background-size: 28px; }
-.page-team .flock::after { left: 74%; top: 14px; background-size: 24px; }
-
-/* contact: leaving the page, others receding left and shrinking */
-.page-contact .flock { background-position: 92% 35%; background-size: 44px; }
-.page-contact .flock::before { left: 84%; top: 26px; background-size: 28px; }
-.page-contact .flock::after { left: 77%; top: 48px; background-size: 20px; }
+/* page furniture paints above the flock */
+header, main, footer { position: relative; z-index: 1; }
 
 /* Content */
 main { padding-top: 2rem; padding-bottom: 3rem; }
