@@ -12,7 +12,7 @@ Europe and Africa.
 
 | | |
 |---|---|
-| **E-mail** | [johan@medagbe.com](mailto:johan@medagbe.com) |
+| **E-mail** | [team@synapse-data.com](mailto:team@synapse-data.com) |
 | **Company** | Synapse Data Analytics, LLC |
 | **Address** | 2810 North Church Street STE 91078 Wilmington, DE, 19802 US |
 | **Registration number** | 10840293 |
