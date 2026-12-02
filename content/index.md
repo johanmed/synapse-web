@@ -7,7 +7,7 @@ nav: Home
 datasets and answer complex questions in biology.</p>
 
 <figure>
-<img src="home.png" alt="Two neurons reaching toward each other, the synapse between them sparking a DNA double helix">
+<img src="home.webp" alt="Two neurons reaching toward each other, the synapse between them sparking a DNA double helix">
 <figcaption>Connecting dots in biology through deep thinking.</figcaption>
 </figure>
 

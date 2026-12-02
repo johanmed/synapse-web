@@ -4,7 +4,7 @@ nav: Team
 ## Creative minds solving hard questions in biology
 
 <figure>
-<img src="team.png" alt="The team together in the office">
+<img src="team.webp" alt="The team together in the office">
 <figcaption>Synapse's team</figcaption>
 </figure>
 

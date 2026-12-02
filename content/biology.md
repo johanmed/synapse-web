@@ -9,7 +9,7 @@ analysis starts from a biological question — related to a trait,
 pathway, or candidate gene — and ends with a biological answer.
 
 <figure>
-<img src="biology.png" alt="Model organisms studied by the Synapse team">
+<img src="biology.webp" alt="Model organisms studied by the Synapse team">
 <figcaption>How does all characteristics of a living organism emerge?</figcaption>
 </figure>
 

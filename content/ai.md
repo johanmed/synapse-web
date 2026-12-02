@@ -12,7 +12,7 @@ empower complex bioinformatics analyses that require deep scrutiny,
 thinking and exploration.
 
 <figure>
-<img src="ai.png" alt="A DNA double helix dissolving into a luminous neural network">
+<img src="ai.webp" alt="A DNA double helix dissolving into a luminous neural network">
 <figcaption>Where AI meets biology: learning the code of life.</figcaption>
 </figure>
 
