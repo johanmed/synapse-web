@@ -22,9 +22,10 @@ design innovative solutions for biological research.
 
 [Johannes](https://www.linkedin.com/in/johannes-medagbe-73b246194)
 designs statistical and AI methods in bioinformatics to accelerate
-discoveries. He has a Master of Science in Bioinformatics from Pwani
-University and is currently undertaking a PhD in Genomics and Machine
-Learning at the University of KwaZulu-Natal.
+discoveries. He has a Master of Science in Bioinformatics and is
+currently undertaking a PhD in Genomics and Machine Learning on the
+topic of "Learning shared representation between genetics, morphology
+and ecology data to improve biological taxonomy".
 
 </div>
 <div class="card" markdown="1">
@@ -34,8 +35,9 @@ Learning at the University of KwaZulu-Natal.
 
 [Bonface](https://www.linkedin.com/in/munyoki-kilyungi) is our most
 experienced software engineer. He leads our compute strategy. He has a
-Master of Science in Data Science from Strathmore University and is
-currently undertaking a PhD in Bioinformatics at Pwani University.
+Master of Science in Data Science and is currently undertaking a PhD
+in Bioinformatics on the topic of "Buildiing agentic systems for
+federated learning across heterogeneous biological databases".
 
 </div>
 <div class="card" markdown="1">
@@ -44,9 +46,11 @@ currently undertaking a PhD in Bioinformatics at Pwani University.
 <p class="role" markdown="1">**Bioinformatician** · Biology expert</p>
 
 [Felix](https://www.linkedin.com/in/lisso-felix-m-b8890b178) is a
-trained biologist and bioinformatician. He enjoys working with genomic
-and pangenomic data. He is currently undertaking his PhD in
-Bioinformatics at Pwani University.
+seasoned biologist and bioinformatician (Master of Science in
+Bioinformatics). He enjoys working with genomic and pangenomic
+data. He is currently undertaking his PhD in Bioinformatics on the
+topic of "Improving genotyping accuracy using pangenomes and Machine
+Learning models".
 
 </div>
 <div class="card" markdown="1">
@@ -56,17 +60,13 @@ Bioinformatics at Pwani University.
 
 [Alex](https://www.linkedin.com/in/alexander-kabui-60718a18b) is our
 most talented programmer. He is interested in building AI programs for
-biology. He is completing his Master of Science in Bioinformatics at
-Pwani University.
+biology. He is completing his Master of Science in Bioinformatics. His
+research topic is on "Mining biological databases for ageing genes: a
+reproducible, AI-assisted prioritization and evaluation framework".
 
 </div>
 </div>
 
-### Collaborations
-
-- [GeneNetwork](https://genenetwork.org)
-- Pwani University Biosciences Research Center (PUBReC)
-- The University of Tennessee Health Science Center (UTHSC)
 
 We offer dedicated support to fast-track your research. [Get in
 touch with us](contact.html) for more information.

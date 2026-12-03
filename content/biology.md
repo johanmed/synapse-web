@@ -15,12 +15,11 @@ pathway, or candidate gene — and ends with a biological answer.
 
 ### Data and research ecosystem
 
-We build on a two-decade old initiative previously known as WebQTL and
-now [GeneNetwork](https://genenetwork.org). We have a rich collection
-of genotypic and phenotypic data for advanced genetic analysis. Each
-dataset has been carefully curated and annotated with extensive
-metadata for use. We are actively working to provide access to more
-experimental datasets to foster biological research.
+We bring together a rich collection of genotypic and phenotypic data
+extracted from public repositories and leverage them advanced genetic
+analysis. Each dataset has been carefully curated and annotated with
+extensive metadata for use. We are actively working to provide access
+to more experimental datasets to foster biological research.
 
 ### Research focus
 
