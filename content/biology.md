@@ -104,5 +104,5 @@ variety of model organisms:
 </div>
 
 We analyze data from these organisms using state-of-the-art
-techniques presented on our [services](services.md) page.
+techniques presented on our [services](services.html) page.
 
