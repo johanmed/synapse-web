@@ -1,7 +1,7 @@
 title: Home
 nav: Home
 
-## Generating biological insights, one synapse at a time
+## Uncovering biological connections, one at a time
 
 <p class="lead">We leverage AI to scale the analysis of biological
 datasets and answer complex questions in biology.</p>
@@ -40,13 +40,13 @@ scale.</p>
 ### Speaking both biology and computation
 
 Our team has been contributing to
-[GeneNetwork](https://genenetwork.org), a long-running open
-resource for systems genetics. We are experts in different fields at
-the confluence of bioinformatics: biology, data science, software
-engineering, and MLOps. We have worked on a number of projects at the
-intersection of genotype-phenotype associations, trait finemapping,
-PheWAS, network inference, pangenome construction and analysis, and
-more. We have designed AI methods to speed up exploration and testing.
+[GeneNetwork](https://genenetwork.org), a long-running open resource
+for systems genetics. We are experts in different fields at the
+confluence of bioinformatics: biology, data science, software
+engineering, and MLOps. We have worked on a number of projects
+involving genotype-phenotype associations, trait finemapping, PheWAS,
+network inference, pangenome construction and analysis, and more. We
+have designed AI methods to speed up exploration and testing.
 
 <p class="cta">
 <a class="btn" href="work.html">Have a look at our work</a>
